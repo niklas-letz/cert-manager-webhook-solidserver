@@ -11,7 +11,7 @@
 groupName: acme.solidserver.niklasletz.dev
 
 certManager:
-  namespace: cert-manager
+  namespace: ""
   serviceAccountName: cert-manager
 
 image:
